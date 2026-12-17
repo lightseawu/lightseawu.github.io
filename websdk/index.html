@@ -3,6 +3,20 @@
   <head>
     <title>Web SDK Index Page</title>
     <style>
+      body {
+        color: #222;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      h1 {
+        margin-bottom: 0.5rem;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+      }
+
       .page-menu {
         display: flex;
         flex-wrap: wrap;
@@ -21,6 +35,14 @@
       .page-menu a:hover,
       .page-menu a:focus {
         background-color: #ddd;
+      }
+
+      #image1 img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+        filter: contrast(1.08) saturate(1.05);
+        image-rendering: auto;
       }
     </style>
     <script type="text/javascript">
